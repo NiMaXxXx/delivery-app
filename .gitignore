@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+
+# Локальные секреты (ключ DaData)
+appsettings.Local.json
+
+# База данных SQLite (создается автоматически при запуске)
+*.db
+*.db-shm
+*.db-wal
+
+# Node.js
+node_modules/
+dist/
+*.tsbuildinfo
+
+# IDE
+.vs/
+.vscode/
+.idea/
